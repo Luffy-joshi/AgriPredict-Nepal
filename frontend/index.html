@@ -12,23 +12,31 @@
 
 <body>
 
-    <div class="container">
+    <header class="header">
+        <h1>🌱 AgriPredict Nepal</h1>
+        <p>Smart Tomato Price Forecasting</p>
+    </header>
 
-        <header>
-            <h1>AgriPredict Nepal 🌱</h1>
-            <p>Tomato Price Prediction System</p>
-        </header>
+    <main class="container">
 
-        <main class="prediction-card">
+        <section class="intro">
+            <h2>Tomato Price Prediction</h2>
+            <p>
+                Estimate the upcoming tomato market price
+                using our Machine Learning model.
+            </p>
+        </section>
 
-            <h2>Predict Tomato Price</h2>
+        <section class="prediction-card">
+
+            <h3>Enter Prediction Details</h3>
 
             <form id="prediction-form">
 
                 <label for="month">Select Month</label>
 
                 <select id="month" required>
-                    <option value="">Choose month</option>
+                    <option value="">Choose a month</option>
                     <option value="1">January</option>
                     <option value="2">February</option>
                     <option value="3">March</option>
@@ -50,27 +58,29 @@
                 <input
                     type="number"
                     id="lag-price"
-                    step="0.01"
                     min="0.01"
-                    placeholder="Enter previous price"
+                    step="0.01"
+                    placeholder="Example: 36.50"
                     required
                 >
 
-                <button type="submit">
-                    Predict Price
+                <button type="submit" id="predict-btn">
+                    Predict Tomato Price
                 </button>
 
             </form>
 
-            <div id="result"></div>
+            <div id="result" class="result">
+                Your prediction will appear here.
+            </div>
 
-        </main>
+        </section>
 
-        <footer>
-            <p>AgriPredict Nepal | Machine Learning Project</p>
-        </footer>
+    </main>
 
-    </div>
+    <footer>
+        <p>AgriPredict Nepal | Machine Learning Project</p>
+    </footer>
 
     <script src="script.js"></script>
 
